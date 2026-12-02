@@ -2,7 +2,7 @@
 
 出海团队输入一个业务问题，拾话梳理海外社区的公开讨论，生成带原帖出处的中文研究简报。团队可以从用户遇到的问题和已经试过的办法出发，继续访谈和验证。
 
-**[打开在线演示](https://shihua.krismakestools.com/)** · [查看实测简报](https://shihua.krismakestools.com/?research=b826e941-127c-46c4-83db-3db4662d4ab5) · [回查一条 GitHub 原帖](https://github.com/jgm/pandoc/discussions/12056)
+**[打开在线演示](https://shihua.krismakestools.com/)** · [查看实测简报](https://shihua.krismakestools.com/?research=b826e941-127c-46c4-83db-3db4662d4ab5) · [回查一条 GitHub 原帖](https://github.com/jgm/pandoc/discussions/12056) · [查看真实群聊简报](https://shihua.krismakestools.com/group-review.html)
 
 ![拾话研究工作台，支持选择研究方向并查看带原帖的简报](preview.webp)
 
