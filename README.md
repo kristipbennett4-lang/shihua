@@ -4,7 +4,12 @@
 
 **[打开在线演示](https://shihua.krismakestools.com/)** · [查看实测简报](https://shihua.krismakestools.com/?research=b826e941-127c-46c4-83db-3db4662d4ab5) · [回查一条 GitHub 原帖](https://github.com/jgm/pandoc/discussions/12056)
 
-![拾话研究工作台，支持选择研究方向并查看带原帖的简报](preview.webp)
+```mermaid
+flowchart LR
+    A[业务问题] --> B[读取公开社区讨论]
+    B --> C[用 AI 筛选并核对主题]
+    C --> D[生成带原帖链接的简报]
+```
 
 ## 一条可核对的发现
 
