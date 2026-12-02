@@ -1,0 +1,32 @@
+{
+  "platform": "GitHub Discussions",
+  "tracks": [
+    {
+      "name": "写作出版",
+      "question": "作者在跨格式转换、排版和出版工具使用中遇到了哪些具体困难？",
+      "sources": [{
+        "id": "pandoc", "name": "Pandoc Discussions", "platform": "GitHub Discussions",
+        "url": "https://github.com/jgm/pandoc/discussions",
+        "feed_url": "https://github.com/jgm/pandoc/discussions.atom"
+      }]
+    },
+    {
+      "name": "家谱研究",
+      "question": "家谱研究者在录入、维护或展示亲属关系时遇到了哪些软件使用问题？",
+      "sources": [{
+        "id": "geneweb", "name": "GeneWeb Discussions", "platform": "GitHub Discussions",
+        "url": "https://github.com/geneweb/geneweb/discussions",
+        "feed_url": "https://github.com/geneweb/geneweb/discussions.atom"
+      }]
+    },
+    {
+      "name": "天文摄影",
+      "question": "天文摄影爱好者在图像校准、叠加和处理流程中遇到了哪些具体问题？",
+      "sources": [{
+        "id": "dss", "name": "DeepSkyStacker Discussions", "platform": "GitHub Discussions",
+        "url": "https://github.com/deepskystacker/DSS/discussions",
+        "feed_url": "https://github.com/deepskystacker/DSS/discussions.atom"
+      }]
+    }
+  ]
+}
